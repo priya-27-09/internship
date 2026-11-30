@@ -92,3 +92,61 @@
 
 ## Learning Outcome
 Learned Python OOP, exception handling, file handling, JSON, CSV, modules, and environment variables through a chatbot project.
+
+# Day 4 – Python for Data: NumPy & Pandas
+
+## Topics Covered
+- Jupyter Notebook and Google Colab
+- NumPy Arrays, Indexing & Slicing
+- Vectorized Operations & Broadcasting
+- Basic Statistics
+- Pandas Series and DataFrame
+- CSV and Excel File Handling
+- Data Cleaning and Filtering
+- GroupBy and Aggregation
+
+## Technologies
+Python, NumPy, Pandas, Google Colab
+
+## Practical Task
+Loaded a CSV dataset using Pandas, handled missing values, added a derived column, performed filtering and grouping, and saved the cleaned dataset as `csv_file.csv`.
+
+# Day 5 – FastAPI Introduction & Routing
+
+## Topics Covered
+- REST API and HTTP Methods
+- FastAPI and Uvicorn
+- GET and POST requests
+- Path and Query Parameters
+- JSON Request Body
+- Swagger UI and ReDoc
+- CSV File Handling
+
+## Technologies
+Python, FastAPI, Uvicorn, Pydantic
+
+## Run Application
+```bash
+pip install fastapi uvicorn
+uvicorn fastt:app --reload
+```
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/` | Hello World |
+| GET | `/health` | Health Check |
+| GET | `/students/{id}` | Get Student |
+| GET | `/students` | Get Students by Department |
+| POST | `/chat` | Chatbot Response |
+
+## API Documentation
+- Swagger UI: `http://127.0.0.1:8000/docs`
+- ReDoc: `http://127.0.0.1:8000/redoc`
+
+INFO:     127.0.0.1:53498 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60976 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64006 - "GET /students/101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51907 - "GET /students?dept=IT HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59731 - "POST /chat HTTP/1.1" 200 OK
