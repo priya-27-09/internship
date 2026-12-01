@@ -150,3 +150,38 @@ INFO:     127.0.0.1:60976 - "GET /health HTTP/1.1" 200 OK
 INFO:     127.0.0.1:64006 - "GET /students/101 HTTP/1.1" 200 OK
 INFO:     127.0.0.1:51907 - "GET /students?dept=IT HTTP/1.1" 200 OK
 INFO:     127.0.0.1:59731 - "POST /chat HTTP/1.1" 200 OK
+
+## Day 6 – Advanced FastAPI Concepts
+
+**Topics Covered:**
+- Pydantic models and request validation
+- Response models
+- Student API using FastAPI
+- Chat API and chat history management
+- GET, POST and DELETE HTTP methods
+- Async and Await concepts
+- CORS middleware
+- Dependency Injection using `Depends()`
+- Environment variables using `.env`
+- Configuration management using `python-dotenv`
+- `.gitignore` configuration
+
+**Files Created:**
+- `main.py`
+- `schemas.py`
+- `config.py`
+- `.env`
+- `.gitignore`
+- `routers/students.py`
+- `routers/chat.py`
+
+**API Features:**
+- Student creation and retrieval
+- Chat message handling
+- Chat history retrieval and deletion
+- Async demonstration endpoint
+- College information using dependency injection
+- Environment-based application settings
+
+**Testing:**
+- Tested API endpoints using FastAPI Swagger UI (`/docs`).
