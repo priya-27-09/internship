@@ -185,3 +185,31 @@ INFO:     127.0.0.1:59731 - "POST /chat HTTP/1.1" 200 OK
 
 **Testing:**
 - Tested API endpoints using FastAPI Swagger UI (`/docs`).
+
+## Day 7 – Databases with FastAPI & API Testing
+
+**Topics Covered:**
+- Relational database concepts: Tables, Primary Keys and SQL operations
+- SQLite database using Python `sqlite3`
+- SQL queries: CREATE, INSERT, SELECT, UPDATE and DELETE
+- Parameterized queries to prevent SQL injection
+- FastAPI Student CRUD API
+- Chat message storage using SQLite
+- FastAPI dependency injection using `Depends()`
+- ORM overview: SQLAlchemy and SQLModel
+- API testing using Pytest and TestClient
+- Logging and friendly error responses
+
+**Files Created:**
+- `day7_main.py`
+- `database.py`
+- `test_day7.py`
+- `day7.db` (generated database)
+
+**API Features:**
+- Create, view, update and delete students
+- Store and retrieve chat messages
+- Database connection management
+- Error handling and validation
+
+**Testing:** 5 Pytest test cases implemented.
