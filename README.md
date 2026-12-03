@@ -213,3 +213,34 @@ INFO:     127.0.0.1:59731 - "POST /chat HTTP/1.1" 200 OK
 - Error handling and validation
 
 **Testing:** 5 Pytest test cases implemented.
+
+## Day 8 – Exploratory Data Analysis (EDA)
+
+### Topics Covered
+- Loading the Iris dataset using Pandas
+- Dataset inspection using head(), shape, info(), and describe()
+- Checking missing values
+- Species count analysis
+- Data visualization using Matplotlib and Seaborn
+- Line plot, bar chart, histogram, and scatter plot
+- Correlation matrix and heatmap
+- Outlier detection using IQR
+- Categorical and numerical feature analysis
+- One-hot encoding
+- Feature scaling using StandardScaler
+
+### Dataset Details
+- Dataset: Iris
+- Total records: 150
+- Total columns: 5
+- Flower species: Setosa, Versicolor, Virginica
+- Missing values: 0
+- Outliers detected in sepal width: 4
+
+### Files
+- `day8_eda.py` – EDA implementation
+- `day8_analysis.ipynb` – EDA notebook (if created)
+
+### Result
+Successfully completed Exploratory Data Analysis, data visualization,
+outlier detection, encoding, and feature scaling.
