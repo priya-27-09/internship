@@ -244,3 +244,47 @@ INFO:     127.0.0.1:59731 - "POST /chat HTTP/1.1" 200 OK
 ### Result
 Successfully completed Exploratory Data Analysis, data visualization,
 outlier detection, encoding, and feature scaling.
+
+## Day 9 – Machine Learning I: Regression with Scikit-learn
+
+### Topics Covered
+- Features (X) and Target (y)
+- Train/Test Split
+- Linear Regression
+- Model training using `fit()` and prediction using `predict()`
+- Polynomial Regression
+- Evaluation Metrics: MAE, MSE, RMSE and R²
+- Baseline Model Comparison
+- Overfitting and Underfitting
+- Actual vs Predicted Visualization
+
+### Practical Implementation
+- Created a student marks dataset using Pandas.
+- Trained a Linear Regression model using Scikit-learn.
+- Implemented Polynomial Regression.
+- Evaluated model performance using regression metrics.
+- Compared Linear Regression with a mean-based baseline.
+- Generated an Actual vs Predicted graph.
+
+### Linear Regression Results
+
+| Metric | Result |
+|---|---:|
+| MAE | 0.5345 |
+| MSE | 0.3482 |
+| RMSE | 0.5901 |
+| R² Score | 0.9993 |
+
+### Baseline Comparison
+
+| Metric | Linear Regression | Baseline |
+|---|---:|---:|
+| MAE | 0.5345 | 22.50 |
+| RMSE | 0.5901 | 22.5014 |
+
+### Files
+- `day9_regression.py` – Regression implementation
+- `day9_actual_vs_predicted.png` – Actual vs Predicted graph
+
+### Result
+Successfully implemented Linear and Polynomial Regression, evaluated model performance and compared the model against a baseline.
