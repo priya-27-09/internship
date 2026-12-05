@@ -288,3 +288,38 @@ outlier detection, encoding, and feature scaling.
 
 ### Result
 Successfully implemented Linear and Polynomial Regression, evaluated model performance and compared the model against a baseline.
+
+## Day 10 – Machine Learning II: Classification & Model Evaluation
+
+### Topics Covered
+- Classification using Iris dataset
+- Logistic Regression
+- Decision Tree Classifier
+- Random Forest Classifier
+- Accuracy, Precision, Recall and F1-score
+- Confusion Matrix
+- 5-Fold Cross-Validation
+- Hyperparameter Tuning using GridSearchCV
+
+### Model Performance
+
+| Model | Accuracy |
+|---|---:|
+| Logistic Regression | 96.67% |
+| Decision Tree | 93.33% |
+| Random Forest | 90.00% |
+
+### Cross-Validation Results
+- Logistic Regression: 97.33%
+- Decision Tree: 95.33%
+- Random Forest: 96.67%
+
+### Best Model
+Logistic Regression achieved the highest test accuracy of 96.67%.
+
+### Files
+- `day10_classification.py` – Classification implementation
+- `day10_confusion_matrix.png` – Confusion matrix visualization
+
+### Result
+Successfully trained and evaluated three classification models, performed cross-validation and completed hyperparameter tuning using GridSearchCV.
