@@ -323,3 +323,30 @@ Logistic Regression achieved the highest test accuracy of 96.67%.
 
 ### Result
 Successfully trained and evaluated three classification models, performed cross-validation and completed hyperparameter tuning using GridSearchCV.
+
+## Day 11 – Unsupervised Learning, Pipelines & FastAPI Model Serving
+
+### Topics Covered
+- Feature scaling using `StandardScaler`
+- Scikit-learn Pipeline
+- Saving and loading models with `joblib`
+- FastAPI prediction endpoint
+- Pydantic input validation
+- K-Means clustering
+- Elbow method for selecting the number of clusters
+
+### Model Results
+- Iris classification pipeline: 93.33% test accuracy
+- K-Means: 3 clusters created with 53, 50 and 47 samples
+- FastAPI prediction endpoint tested through Swagger UI
+- Missing and invalid input validation tested successfully
+
+### Files
+- `day11_pipeline.py` – Trains and saves the ML pipeline
+- `model.joblib` – Saved trained pipeline
+- `day11_api.py` – FastAPI prediction API
+- `day11_kmeans.py` – K-Means clustering and elbow method
+- `day11_elbow_method.png` – Elbow method plot
+
+### Result
+Successfully trained and saved a classification pipeline, served predictions through FastAPI, tested input validation, and performed K-Means clustering.
