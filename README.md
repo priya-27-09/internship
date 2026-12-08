@@ -350,3 +350,45 @@ Successfully trained and evaluated three classification models, performed cross-
 
 ### Result
 Successfully trained and saved a classification pipeline, served predictions through FastAPI, tested input validation, and performed K-Means clustering.
+
+## Day 12 – NLP Basics & Text Classification
+
+### Topics Covered
+- Natural Language Processing (NLP)
+- Text cleaning and preprocessing
+- Tokenisation
+- Bag of Words and TF-IDF
+- Naive Bayes classification
+- Spam detection
+- Model evaluation: Precision, Recall and F1-score
+- FastAPI model serving
+
+### Dataset
+- Dataset: UCI SMS Spam Collection
+- Total messages: 5,572
+- Ham messages: 4,825
+- Spam messages: 747
+
+### Model Performance
+- Algorithm: Multinomial Naive Bayes
+- TF-IDF features: 8,341
+- Accuracy: 96.41%
+- Spam Precision: 100%
+- Spam Recall: 73%
+- Spam F1-score: 84%
+
+### FastAPI
+Created a `POST /classify-text` endpoint that:
+- Accepts SMS text as input
+- Performs text cleaning and TF-IDF transformation
+- Predicts HAM or SPAM
+- Returns prediction and confidence
+- Validates input using Pydantic
+
+### Files Created
+- `day12_nlp.py`
+- `day12_api.py`
+- `day12_spam_model.joblib`
+
+### Result
+Successfully trained and evaluated an SMS spam classifier and integrated it with FastAPI.
