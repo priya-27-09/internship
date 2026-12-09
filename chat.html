@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 13 - AI Chatbot</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f4f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .chat-container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #0002;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        #chat-box {
+            height: 400px;
+            overflow-y: auto;
+            border: 1px solid #ddd;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+
+        .message {
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            white-space: pre-wrap;
+        }
+
+        .user {
+            background: #dceeff;
+            text-align: right;
+        }
+
+        .bot {
+            background: #e8e8e8;
+        }
+
+        .input-area {
+            display: flex;
+            gap: 8px;
+        }
+
+        input {
+            flex: 1;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            padding: 12px 18px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:disabled {
+            background: #999;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="chat-container">
+        <h2>AI Chatbot</h2>
+
+        <div id="chat-box"></div>
+
+        <div class="input-area">
+            <input
+                type="text"
+                id="message"
+                placeholder="Type your message..."
+            >
+            <button id="send-btn" onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <script>
+        const sessionId = "priya_web_chat";
+
+        function addMessage(text, sender) {
+            const chatBox = document.getElementById("chat-box");
+            const message = document.createElement("div");
+
+            message.className = "message " + sender;
+            message.textContent = text;
+
+            chatBox.appendChild(message);
+            chatBox.scrollTop = chatBox.scrollHeight;
+
+            return message;
+        }
+
+        async function sendMessage() {
+            const input = document.getElementById("message");
+            const button = document.getElementById("send-btn");
+            const text = input.value.trim();
+
+            if (!text) return;
+
+            addMessage(text, "user");
+            input.value = "";
+            button.disabled = true;
+
+            const botMessage = addMessage("", "bot");
+
+            try {
+                const response = await fetch(
+                    "http://127.0.0.1:8005/chat/stream",
+                    {
+                        method: "POST",
+                        headers: {
+                            "Content-Type": "application/json"
+                        },
+                        body: JSON.stringify({
+                            session_id: sessionId,
+                            message: text
+                        })
+                    }
+                );
+
+                if (!response.ok) {
+                    throw new Error("Server error: " + response.status);
+                }
+
+                const reader = response.body.getReader();
+                const decoder = new TextDecoder();
+
+                while (true) {
+                    const { value, done } = await reader.read();
+
+                    if (done) break;
+
+                    botMessage.textContent += decoder.decode(
+                        value,
+                        { stream: true }
+                    );
+
+                    document.getElementById("chat-box").scrollTop =
+                        document.getElementById("chat-box").scrollHeight;
+                }
+
+                botMessage.textContent += decoder.decode();
+
+            } catch (error) {
+                botMessage.textContent =
+                    "Error connecting to chatbot. Please try again.";
+                console.error(error);
+
+            } finally {
+                button.disabled = false;
+                input.focus();
+            }
+        }
+
+        document.getElementById("message").addEventListener(
+            "keydown",
+            function(event) {
+                if (event.key === "Enter") {
+                    sendMessage();
+                }
+            }
+        );
+    </script>
+</body>
+</html>

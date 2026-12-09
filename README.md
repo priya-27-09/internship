@@ -392,3 +392,64 @@ Created a `POST /classify-text` endpoint that:
 
 ### Result
 Successfully trained and evaluated an SMS spam classifier and integrated it with FastAPI.
+
+## Day 13 – Generative AI & LLM Chatbot
+
+### Objective
+Build an AI-powered chatbot using the Google Gemini API, FastAPI, SQLite, and HTML, CSS, and JavaScript.
+
+### Technologies Used
+- Python
+- Google Gemini API
+- FastAPI
+- SQLite
+- HTML, CSS, JavaScript
+- Uvicorn
+
+### Features
+- AI-powered chatbot using Gemini.
+- System prompt and prompt engineering.
+- Conversation history stored in SQLite.
+- Streaming AI responses.
+- Rule-based fallback when Gemini is unavailable.
+- Interactive chatbot webpage.
+
+### Files Created
+- `day13_chatbot.py` – Gemini chatbot experiments.
+- `day13_api.py` – FastAPI chatbot backend.
+- `chat.html` – Chatbot frontend.
+
+### API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/` | Home |
+| POST | `/chat` | AI chatbot |
+| POST | `/chat/stream` | Streaming chatbot |
+| GET | `/chat-ui` | Chatbot webpage |
+
+### Run the Project
+
+```bash
+python -m uvicorn day13_api:app --reload --port 8005
+```
+
+Open the API documentation:
+
+```text
+http://127.0.0.1:8005/docs
+```
+
+Open the chatbot webpage:
+
+```text
+http://127.0.0.1:8005/chat-ui
+```
+
+### Result
+Successfully developed and tested an AI chatbot with Gemini API integration, SQLite conversation history, streaming responses, and a web-based chat interface.
+
+### Security
+- Store the Gemini API key in `.env`.
+- Keep `.env` excluded through `.gitignore`.
+- Never upload API keys to GitHub.
