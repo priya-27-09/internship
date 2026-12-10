@@ -453,3 +453,40 @@ Successfully developed and tested an AI chatbot with Gemini API integration, SQL
 - Store the Gemini API key in `.env`.
 - Keep `.env` excluded through `.gitignore`.
 - Never upload API keys to GitHub.
+
+## Day 14 – RAG-Based Knowledge Chatbot
+
+### Objective
+Build a Retrieval-Augmented Generation (RAG) chatbot that answers questions using custom documents.
+
+### Features
+- Loads 5 TXT knowledge documents.
+- Splits documents into 52 text chunks.
+- Uses TF-IDF and cosine similarity for document retrieval.
+- Uses Gemini API to generate context-based answers.
+- Displays source filenames with answers.
+- Returns a not-found response when relevant information is unavailable.
+- Provides a FastAPI `/ask` endpoint.
+
+### Technologies
+- Python
+- FastAPI
+- Google Gemini API
+- Scikit-learn
+- TF-IDF
+- Cosine Similarity
+
+### API Endpoints
+- `GET /` – Home
+- `GET /health` – API health and document statistics
+- `POST /ask` – Ask questions using RAG
+
+### Testing
+Successfully tested relevant and unrelated questions using Swagger UI.
+
+### Run the Project
+```bash
+uvicorn day14_rag:app --reload --port 8014
+```
+
+Swagger UI: `http://127.0.0.1:8014/docs`

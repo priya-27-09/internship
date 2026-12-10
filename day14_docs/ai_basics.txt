@@ -1,0 +1,15 @@
+AI and Machine Learning Basics
+
+Artificial Intelligence (AI) enables machines to perform tasks that usually require human intelligence.
+
+Machine Learning (ML) is a subset of AI that allows computers to learn from data without being explicitly programmed for every task.
+
+Deep Learning is a subset of Machine Learning that uses neural networks with multiple layers.
+
+Natural Language Processing (NLP) helps computers understand, interpret and generate human language.
+
+Computer Vision enables computers to analyze and understand images and videos.
+
+Generative AI creates new content such as text, images, audio and code.
+
+A chatbot is a software application that communicates with users through text or voice.

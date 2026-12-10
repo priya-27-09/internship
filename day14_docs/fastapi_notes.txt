@@ -1,0 +1,21 @@
+FastAPI Notes
+
+FastAPI is a modern Python framework used to build web APIs.
+
+An API allows two software applications to communicate with each other.
+
+GET requests are used to retrieve data.
+
+POST requests are used to send data to a server.
+
+PUT requests are used to update existing data.
+
+DELETE requests are used to delete data.
+
+Pydantic is used by FastAPI for data validation.
+
+Uvicorn is an ASGI server used to run FastAPI applications.
+
+Swagger UI provides an interactive interface to test API endpoints.
+
+FastAPI supports asynchronous programming using async and await.

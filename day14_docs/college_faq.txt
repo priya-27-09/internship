@@ -1,0 +1,23 @@
+
+College Frequently Asked Questions
+
+Q: What is Artificial Intelligence?
+A: Artificial Intelligence is a technology that enables computers to perform tasks that normally require human intelligence.
+
+Q: What is Machine Learning?
+A: Machine Learning is a branch of AI that allows computers to learn patterns from data.
+
+Q: What is Python?
+A: Python is a high-level programming language used in AI, machine learning, web development and data science.
+
+Q: What is an internship?
+A: An internship provides practical work experience and helps students develop professional skills.
+
+Q: What is RAG?
+A: Retrieval-Augmented Generation is a technique that retrieves relevant information from documents and uses it to generate answers.
+
+Q: What is FastAPI?
+A: FastAPI is a Python framework used to build APIs.
+
+Q: What is NLP?
+A: Natural Language Processing enables computers to understand and process human language.

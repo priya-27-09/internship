@@ -1,0 +1,25 @@
+Machine Learning Notes
+
+Supervised Learning uses labelled data to train a model.
+
+Unsupervised Learning finds patterns in data without labelled outputs.
+
+Classification predicts categories or classes.
+
+Regression predicts continuous numerical values.
+
+Clustering groups similar data points together.
+
+Linear Regression is used to predict continuous values.
+
+Logistic Regression is commonly used for classification.
+
+Decision Tree is a model that makes predictions using decision rules.
+
+K-Means is an unsupervised clustering algorithm.
+
+Model accuracy measures the proportion of correct predictions.
+
+Training data is used to train a machine learning model.
+
+Testing data is used to evaluate the trained model.

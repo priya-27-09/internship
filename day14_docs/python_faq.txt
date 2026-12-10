@@ -1,0 +1,23 @@
+Python Programming FAQ
+
+Python is a high-level, interpreted programming language.
+
+Python supports object-oriented, procedural and functional programming.
+
+A variable is a name used to store a value.
+
+A list is an ordered and mutable collection in Python.
+
+A tuple is an ordered and immutable collection.
+
+A dictionary stores data in key-value pairs.
+
+A function is a reusable block of code that performs a specific task.
+
+A module is a Python file containing reusable code.
+
+An exception is an error that occurs during program execution.
+
+Pandas is a Python library used for data manipulation and analysis.
+
+NumPy is a Python library used for numerical computing.
