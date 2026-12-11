@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Help AI Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Student Help AI Assistant</h1>
+            <p>Ask questions and get AI-powered answers</p>
+        </header>
+
+        <main>
+            <div id="chat-box" class="chat-box">
+                <div class="message bot">
+                    Hello! Welcome to Student Help AI. How can I help you?
+                </div>
+            </div>
+
+            <div id="loading" class="loading" hidden>
+                AI is thinking...
+            </div>
+
+            <div class="input-area">
+                <input
+                    type="text"
+                    id="question"
+                    placeholder="Type your question..."
+                >
+                <button id="send-btn" onclick="sendMessage()">Send</button>
+            </div>
+
+            <button class="history-btn" onclick="loadHistory()">
+                View Chat History
+            </button>
+
+            <section class="prediction">
+                <h2>Iris Flower Prediction</h2>
+                <p>Enter flower measurements (cm)</p>
+
+                <div class="fields">
+                    <input id="sl" type="number" step="any" placeholder="Sepal length">
+                    <input id="sw" type="number" step="any" placeholder="Sepal width">
+                    <input id="pl" type="number" step="any" placeholder="Petal length">
+                    <input id="pw" type="number" step="any" placeholder="Petal width">
+                </div>
+
+                <button onclick="predictFlower()">Predict Species</button>
+                <p id="prediction-result"></p>
+            </section>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

@@ -490,3 +490,68 @@ uvicorn day14_rag:app --reload --port 8014
 ```
 
 Swagger UI: `http://127.0.0.1:8014/docs`
+
+# Student Help AI Assistant
+
+## Overview
+A student support system combining Retrieval-Augmented Generation (RAG), Machine Learning prediction, and SQLite chat history using FastAPI.
+
+## Features
+- RAG-based student question answering using Gemini AI.
+- Document retrieval using TF-IDF and cosine similarity.
+- Iris flower species prediction using a trained ML model.
+- SQLite database for chat history.
+- FastAPI REST API.
+- HTML, CSS and JavaScript frontend.
+- Automated testing using Pytest.
+
+## Technologies
+Python, FastAPI, Gemini API, Scikit-learn, TF-IDF, SQLite, HTML, CSS, JavaScript, Pytest.
+
+## Project Structure
+```text
+day15_final_project/
+├── main.py
+├── db.py
+├── schemas.py
+├── routers/
+├── services/
+├── models/
+├── static/
+└── tests/
+```
+
+## Setup
+1. Activate the Python virtual environment.
+2. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Configure `GEMINI_API_KEY` in the root `.env` file.
+4. Start the application:
+
+```bash
+uvicorn main:app --app-dir day15_final_project --port 8015
+```
+
+5. Open `http://127.0.0.1:8015/`.
+
+## API Endpoints
+- GET `/health`
+- POST `/chat`
+- GET `/history`
+- POST `/predict`
+
+## Testing
+Run:
+
+```bash
+pytest day15_final_project/tests -v
+```
+
+Test result: 4 passed.
+
+## Project Status
+Completed and tested locally as part of the 15-day Python and AI/ML internship.
